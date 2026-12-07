@@ -5,6 +5,4 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+I am currently an Engineering Physics student at Cornell. I like anything physics-related, but I am particularly interested in optics/photonics and applications of quantum mechanics. I am hoping to join a research group in the AEP or ECE school to further my depth of knowledge on the topics that interest me.
