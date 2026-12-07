@@ -1,12 +1,12 @@
 ---
 layout: project
-title: Radio CAD Rendering
-description: Advanced CAD Project
+title: Automobile Air Conditioning System
+description: R-134a Baseline and Conversion to R-1234yf
 technologies:
-  - Autodesk Fusion
+  - Latex
 featured: false   # change to true to always show this project on your home page
-image: /assets/images/radio-machine-cad.jpg
-imagealt: Line-art CAD drawing of a vintage tabletop radio, with four vacuum tubes and a tuning coil mounted above the dial and speaker grilles
+image: /assets/images/automobile-ac.jpg
+imagealt: Schematic of Automobile AC System
 ---
 
 > 📄 **Example page.** Replace all of it with your own project. The Latin text below is
