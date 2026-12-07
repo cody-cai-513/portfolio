@@ -370,6 +370,13 @@ main {
 //  A single project page
 // ---------------------------------------------------------------------------
 
+.project {
+  width: min(#{$measure-project}, 92vw);
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
 .project > .card-meta { margin-bottom: $s-2; }
 .project h1 { margin-bottom: $s-2; }
 .project .lede { margin-bottom: $s-4; }
