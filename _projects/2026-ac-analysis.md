@@ -11,8 +11,8 @@ imagealt: Schematic of Automobile AC System
 
 For the final assignment of the year, my Thermodynamics professor asked us to do a comparison of two refrigerants (R-134a and R-1234yf) for the AC system of an automobile. The document below outlines my calculations of the performance differences for these two refrigerants.
 
-[Download the PDF]({{ "/assets/pdfs/automobile-ac-analysis.pdf" | relative_url }})
+[Download the PDF]({{ "/assets/automobile-ac-analysis.pdf" | relative_url }})
 
-<object data="{{ '/assets/pdfs/automobile-ac-analysis.pdf' | relative_url }}" type="application/pdf" width="100%" style="height: 90vh;">
-  <p>Your browser can't display the PDF here. <a href="{{ '/assets/pdfs/automobile-ac-analysis.pdf' | relative_url }}">Download it instead</a>.</p>
+<object data="{{ '/assets/automobile-ac-analysis.pdf' | relative_url }}" type="application/pdf" width="100%" style="height: 90vh;">
+  <p>Your browser can't display the PDF here. <a href="{{ '/assets/automobile-ac-analysis.pdf' | relative_url }}">Download it instead</a>.</p>
 </object>
